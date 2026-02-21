@@ -70,22 +70,18 @@ namespace PasswordApp
 
             if (score < 30)
             {
-                progressStrength.ForeColor = Color.Red;
                 lblStrength.Text = $"Слабый: {score}%";
             }
             else if (score < 60)
             {
-                progressStrength.ForeColor = Color.Orange;
                 lblStrength.Text = $"Средний: {score}%";
             }
             else if (score < 80)
             {
-                progressStrength.ForeColor = Color.YellowGreen;
                 lblStrength.Text = $"Хороший: {score}%";
             }
             else
             {
-                progressStrength.ForeColor = Color.Green;
                 lblStrength.Text = $"Отличный: {score}%";
             }
         }
