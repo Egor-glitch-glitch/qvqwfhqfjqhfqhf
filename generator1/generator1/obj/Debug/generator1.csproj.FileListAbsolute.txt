@@ -1,0 +1,11 @@
+C:\Users\Администратор\source\repos\generator1\generator1\obj\Debug\generator1.csproj.AssemblyReference.cache
+C:\Users\Администратор\source\repos\generator1\generator1\obj\Debug\generator1.Properties.Resources.resources
+C:\Users\Администратор\source\repos\generator1\generator1\obj\Debug\generator1.csproj.GenerateResource.cache
+C:\Users\Администратор\source\repos\generator1\generator1\obj\Debug\generator1.csproj.CoreCompileInputs.cache
+C:\Users\Администратор\source\repos\generator1\generator1\bin\Debug\generator1.exe.config
+C:\Users\Администратор\source\repos\generator1\generator1\bin\Debug\generator1.exe
+C:\Users\Администратор\source\repos\generator1\generator1\bin\Debug\generator1.pdb
+C:\Users\Администратор\source\repos\generator1\generator1\obj\Debug\generator1.exe
+C:\Users\Администратор\source\repos\generator1\generator1\obj\Debug\generator1.pdb
+C:\Users\Администратор\source\repos\generator1\generator1\obj\Debug\generator1.exe.config
+C:\Users\Администратор\source\repos\generator1\generator1\obj\Debug\PasswordApp.generator1.resources
